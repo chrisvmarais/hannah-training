@@ -576,7 +576,6 @@ html, body {
 
   <div class="section-nav">
     <button class="snav-btn active" onclick="showSection('schedule',this)">Schedule</button>
-    <button class="snav-btn" onclick="showSection('races',this)">Races</button>
     <button class="snav-btn" onclick="showSection('gym',this)">Gym</button>
     <button class="snav-btn" onclick="showSection('yoga',this)">Yoga</button>
     <button class="snav-btn" onclick="showSection('running',this)">Running</button>
@@ -594,12 +593,6 @@ html, body {
       <button class="week-nav-btn" onclick="changeWeek(1)">›</button>
     </div>
     <div id="week-days"></div>
-  </div>
-
-  <!-- RACES -->
-  <div id="sec-races" class="section">
-    <div class="sec-title">Race Calendar</div>
-    <div class="race-list" id="race-list"></div>
   </div>
 
   <!-- GYM -->
@@ -1124,15 +1117,6 @@ const YOGA_B = {
   ]
 };
 
-const RACES = [
-  { date: 'Apr–Jun', day: '', name: 'Wasatch #1–7 + Half Marathon', sub: 'Completed ✓', note: 'Eagle Mtn, Dimple Dell ×2, Soldier Hollow, Heber, TBD, Solitude + half marathon — all done', type: 'done' },
-  { date: 'Jul 8', day: 'Wed', name: 'Alta', sub: 'Wasatch Trail Series #8', note: 'High vert · excellent Moab prep · keep controlled during rebuild', type: 'wasatch' },
-  { date: 'Jul 15', day: 'Wed', name: 'Snowbird', sub: 'Wasatch Trail Series #9', note: 'Back-to-back with Alta — keep controlled', type: 'wasatch' },
-  { date: 'Jul 29', day: 'Wed', name: 'Brighton', sub: 'Wasatch Trail Series #10', note: '', type: 'wasatch' },
-  { date: 'Aug 5', day: 'Wed', name: 'Alta #2', sub: 'Wasatch Trail Series #11', note: '', type: 'wasatch' },
-  { date: 'Aug 19', day: 'Wed', name: 'Snowbird #2', sub: 'Wasatch Trail Series #12', note: 'Final series race · peak block starts after', type: 'wasatch' },
-  { date: 'Nov 7', day: 'Sat', name: 'Moab Trail Marathon', sub: 'A Race · 26.2 mi', note: 'The goal. Everything has led to this.', type: 'a' },
-];
 
 // ─────────────────────────────────────────────
 // STATE
@@ -1409,33 +1393,6 @@ function changeWeek(dir) {
 // ─────────────────────────────────────────────
 // RENDER RACES
 // ─────────────────────────────────────────────
-function renderRaces() {
-  const container = document.getElementById('race-list');
-  let lastType = null;
-  let html = '';
-  RACES.forEach(r => {
-    if (r.type !== lastType) {
-      const label = r.type === 'a' ? 'A Race' : r.type === 'b' ? 'B Race — Half Marathon' : r.type === 'done' ? 'Completed' : 'Wasatch Trail Series — Upcoming (Wednesdays)';
-      html += `<div class="race-section-header">${label}</div>`;
-      lastType = r.type;
-    }
-    const dotColor = r.type === 'a' ? 'var(--coral)' : r.type === 'b' ? 'var(--amber)' : r.type === 'done' ? 'var(--ink-light)' : 'var(--teal)';
-    const opacity = r.type === 'done' ? 'opacity:.6' : '';
-    html += `<div class="race-item ${r.type === 'a' ? 'a-race' : r.type === 'b' ? 'b-race' : ''}" style="${opacity}">
-      <div class="race-dot-lg" style="background:${dotColor}"></div>
-      <div class="race-date-col">
-        <div class="race-date-main">${r.date}</div>
-        <div class="race-date-day">${r.day}</div>
-      </div>
-      <div>
-        <div class="race-name">${r.name}</div>
-        <div class="race-sub">${r.sub}</div>
-        ${r.note ? `<div class="race-note-text">${r.note}</div>` : ''}
-      </div>
-    </div>`;
-  });
-  container.innerHTML = html;
-}
 
 // ─────────────────────────────────────────────
 // RENDER GYM
@@ -1553,50 +1510,52 @@ function renderRunning() {
 function renderOverview() {
   document.getElementById('overview-content').innerHTML = `
     <div class="info-card">
-      <h3>Rebuild — Returning to Structure</h3>
-      <p>Jun 29 – Jul 12 · Easy effort running to rebuild structured fitness — Wasatch races have kept the engine running, but no hard workouts or big long runs yet. Long run builds gently 8 → 9 mi. Gym rotates through all three workouts.</p>
-      <div style="margin-top:8px"><span class="badge badge-teal">easy effort</span><span class="badge badge-purple">gym rotation</span><span class="badge badge-gray">no hard workouts yet</span></div>
+      <h3>Post-Moab Recovery</h3>
+      <p>Nov 9 – Nov 29 · Rest, easy movement, then Gym A, B and C and short easy runs to come back gradually.</p>
+      <div style="margin-top:8px"><span class="badge badge-gray">recover</span><span class="badge badge-teal">easy effort</span></div>
     </div>
     <div class="info-card">
-      <h3>Build — Back to Full Training</h3>
-      <p>Jul 13 – Aug 19 · Hill workouts and tempo runs reintroduced gradually. Every Wasatch Wednesday race slots in as the workout run replacement. Saturday long runs grow to 15–16 mi. Gym continues rotating A/B/C.</p>
-      <div style="margin-top:8px"><span class="badge badge-teal">volume build</span><span class="badge badge-amber">race fitness</span><span class="badge badge-purple">gym rotation</span></div>
+      <h3>Ski Prep Phase 1: Stability &amp; Mobility</h3>
+      <p>Weeks 1 to 4 · Nov 30 – Dec 27 · Ankle and hip control, glute med and low core at about 6 to 7 out of 10. Week 4 is a deload.</p>
     </div>
     <div class="info-card">
-      <h3>Phase 3 — Peak &amp; Taper</h3>
-      <p>Aug 24 – Nov 7 · No more Wasatch races. True peak block with long runs 18–22 mi through late September, then a structured cutback week, a final build week, and a 3-week taper into Moab on November 7th.</p>
-      <div style="margin-top:8px"><span class="badge badge-coral">race specific</span><span class="badge badge-teal">peak volume</span><span class="badge badge-gray">taper</span></div>
+      <h3>Phase 2: Strength Build</h3>
+      <p>Weeks 5 to 8 · Dec 28 – Jan 24 · Real load at about 7 to 8 out of 10 as ski days pick up. Week 8 is a deload.</p>
     </div>
     <div class="info-card">
-      <h3>Weekly Template</h3>
+      <h3>Phase 3: Eccentric Strength &amp; Ski Power</h3>
+      <p>Weeks 9 to 12 · Jan 25 – Feb 21 · Slow lowering, controlled landings, lateral stability. Week 12 is a deload.</p>
+    </div>
+    <div class="info-card">
+      <h3>Phase 4: Endurance &amp; Maintenance</h3>
+      <p>Weeks 13 to 16 · Feb 22 – Mar 21 · Higher reps, shorter rest, same weights. Week 16 is a deload.</p>
+    </div>
+    <div class="info-card">
+      <h3>Spring Run &amp; Hike Prep</h3>
+      <p>Mar 22 – Apr 4 · Back to easy runs, hills and tempo, with a long hike or run on Saturday to get ready for trail season.</p>
+      <div style="margin-top:8px"><span class="badge badge-teal">easy runs</span><span class="badge badge-amber">hills &amp; tempo</span><span class="badge badge-purple">hiking</span></div>
+    </div>
+    <div class="info-card">
+      <h3>Ski Week Template</h3>
       <p>
         <strong>Mon</strong> — Yoga (A/B alternating)<br>
-        <strong>Tue</strong> — Gym (A/B/C rotating)<br>
-        <strong>Wed</strong> — Rest / easy run / Wasatch race<br>
-        <strong>Thu</strong> — Workout run (or easy if Wed was a race)<br>
-        <strong>Fri</strong> — Gym (A/B/C rotating)<br>
-        <strong>Sat</strong> — Long run (every week)<br>
+        <strong>Tue</strong> — Ski Strength 1 (45 min)<br>
+        <strong>Wed</strong> — Optional easy run or rest<br>
+        <strong>Thu</strong> — Ski Strength 2 (40 to 45 min)<br>
+        <strong>Fri</strong> — Ski Strength 3, optional (30 min, skip if you take a class)<br>
+        <strong>Sat</strong> — Ski day or easy trail run<br>
         <strong>Sun</strong> — Rest
-      </p>
-    </div>
-    <div class="info-card">
-      <h3>Gym Rotation</h3>
-      <p>
-        <strong>A — Express (30 min):</strong> glute med, core, ankle<br>
-        <strong>B — Downhill (45 min):</strong> eccentric quads, plyos, shoulders<br>
-        <strong>C — Posterior Chain (45 min):</strong> hamstrings, glutes, adductors, arms<br><br>
-        Each shows up roughly every other gym day — see the Gym tab for full detail.
       </p>
     </div>
     <div class="info-card">
       <h3>Key Principles</h3>
       <p>
-        · 80% of running in Z1–Z2 (aerobic base)<br>
-        · Saturday long run is sacred — keep it every week<br>
-        · Wasatch races replace Thu workout, not Saturday<br>
-        · Thu becomes easy/rest after every Wednesday race<br>
-        · Pull back Sat long run 1–2 mi on race weeks if needed<br>
-        · One Wasatch race per week max — never stack two
+        · Odd weeks use the exercises as written, even weeks use the swap<br>
+        · Keep Strength 1 and 2 at least 48 hours before a hard ski day<br>
+        · Stop each set with 2 or 3 reps left<br>
+        · Add load only when every round hits the top of the rep range<br>
+        · Skip a missed day rather than doubling up<br>
+        · No weight on the palms: planks on the forearms
       </p>
     </div>`;
 }
@@ -1714,7 +1673,6 @@ function updateSyncBadge(status) {
 // ─────────────────────────────────────────────
 initCurrentWeek();
 renderSchedule();
-renderRaces();
 renderGym();
 renderYoga();
 renderRunning();
