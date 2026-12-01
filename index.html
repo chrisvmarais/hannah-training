@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Moab 2026">
+<meta name="apple-mobile-web-app-title" content="Ski Prep">
 <meta name="theme-color" content="#1a1a1a">
-<title>Moab Trail Marathon 2026</title>
+<title>Ski Prep</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -563,8 +563,8 @@ html, body {
 
   <div class="app-header">
     <div class="header-eyebrow">Training Plan · 2026</div>
-    <div class="header-title">Moab Trail<br><em>Marathon</em></div>
-    <div class="header-sub">Hannah · Nov 7, 2026</div>
+    <div class="header-title">Ski<br><em>Prep</em></div>
+    <div class="header-sub">Hannah · Nov 30 to early April</div>
     <div style="display:flex;align-items:center;gap:8px;margin-top:12px;position:relative;z-index:1;flex-wrap:wrap">
       <div class="phase-pill" id="current-phase-pill" style="margin-top:0">
         <div class="phase-dot"></div>
@@ -989,6 +989,24 @@ const WEEKS = [
     { d:"Sat", title:"Ski Day or Easy Run", sub:"Fun day \u00b7 ski, hike or easy trail run", type:"run", emoji:"\ud83c\udfbf", detail: { type:'run', run:'easy', phase:3, notes:'Ski, skin, hike or an easy trail run · keep Ski Strength 1 and 2 at least 48 hours before a hard ski day' } },
     { d:"Sun", title:"Rest", sub:"Full rest or easy movement", type:"rest", emoji:"\ud83d\ude34", detail: null },
   ]},
+  { phase: 'Spring Run & Hike Prep', label: 'Week of Mar 22 · Back to the Trail', miles: '~12 mi + hike', days: [
+    { d:'Mon', title:'Yoga B', sub:'Upper body & thoracic · 45 min', type:'yoga', emoji:'🧘', detail: { type:'yoga', seq:'B' } },
+    { d:'Tue', title:'Gym B', sub:'Downhill strength & power · 45 min', type:'gym', emoji:'💪', detail: { type:'gym', workout:'B' } },
+    { d:'Wed', title:'Easy Run', sub:'3 to 4 mi · easy', type:'run', emoji:'🏃', detail: { type:'run', run:'easy', phase:1, notes:'3 to 4 mi easy · Z1 to Z2 · first runs back after ski season' } },
+    { d:'Thu', title:'Hill Workout', sub:'30 to 45 min · hills', type:'run', emoji:'🏃', detail: { type:'run', run:'hill', phase:1, notes:'hills' } },
+    { d:'Fri', title:'Gym C', sub:'Posterior chain, adductors & arms · 45 min', type:'gym', emoji:'💪', detail: { type:'gym', workout:'C' } },
+    { d:'Sat', title:'Long Hike or Run', sub:'2 to 3 hr · hike with some running', type:'run', emoji:'🏔', detail: { type:'run', run:'long', phase:1, notes:'2 to 3 hr on trail · hike the steeps, jog flats and downs · light pack' } },
+    { d:'Sun', title:'Rest', sub:'Full rest', type:'rest', emoji:'😴', detail: null },
+  ]},
+  { phase: 'Spring Run & Hike Prep', label: 'Week of Mar 29 · Build the Base', miles: '~16 mi + hike', days: [
+    { d:'Mon', title:'Yoga A', sub:'Hips & lower body · 45 min', type:'yoga', emoji:'🧘', detail: { type:'yoga', seq:'A' } },
+    { d:'Tue', title:'Gym A', sub:'Express glute med & ankle · 30 min', type:'gym', emoji:'💪', detail: { type:'gym', workout:'A' } },
+    { d:'Wed', title:'Easy Run', sub:'4 mi · easy', type:'run', emoji:'🏃', detail: { type:'run', run:'easy', phase:1, notes:'4 mi easy · Z1 to Z2' } },
+    { d:'Thu', title:'Tempo Run', sub:'30 to 40 min · tempo', type:'run', emoji:'🏃', detail: { type:'run', run:'tempo', phase:1, notes:'tempo' } },
+    { d:'Fri', title:'Gym B', sub:'Downhill strength & power · 45 min', type:'gym', emoji:'💪', detail: { type:'gym', workout:'B' } },
+    { d:'Sat', title:'Long Hike or Run', sub:'3 to 4 hr · hike with some running', type:'run', emoji:'🏔', detail: { type:'run', run:'long', phase:1, notes:'3 to 4 hr on trail · hike the steeps, jog flats and downs · practice fueling' } },
+    { d:'Sun', title:'Rest', sub:'Full rest', type:'rest', emoji:'😴', detail: null },
+  ]},
 ];
 
 const SKI_PHASE_NOTES = {"1": "Moderate effort, about 6 to 7 out of 10. Week 4 is a deload: drop one round from every block.", "2": "Main lifts at about 7 to 8 out of 10 with 2 or 3 reps left. Add weight when every round hits the top of the rep range. Week 8 is a deload: drop one round per block and use about 10 percent less weight.", "3": "Slow lowering, controlled landings, lateral stability. Jumps are low volume and always end in a 2 second stuck landing. Week 12 is a deload: drop one round per block and skip the jumps.", "4": "Reps up, rest down. Keep the Phase 3 weights and aim for 10 to 15 reps. Week 16 is a deload: drop one round per block. Repeat this phase if the season runs past mid March."};
@@ -1196,7 +1214,7 @@ function renderSchedule() {
         <span style="font-size:12px;color:var(--ink-light)">workouts logged of ${totalDays} total</span>
       </div>
       <div class="progress-bar-bg"><div class="progress-bar-fill" style="width:${pct}%"></div></div>
-      <div class="progress-stats"><span>${pct}% complete</span><span>Moab: Nov 7, 2026</span></div>
+      <div class="progress-stats"><span>${pct}% complete</span></div>
     </div>`;
 
   week.days.forEach((day, dayIdx) => {
