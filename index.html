@@ -818,7 +818,173 @@ const WEEKS = [
     { d:'Sat', title:'MOAB MARATHON', sub:'Nov 7 · 26.2 mi · go get it 🔥', type:'race', emoji:'🔥', detail: { type:'race', name:'Moab Trail Marathon', notes:'A Race · Nov 7 · 26.2 mi · everything you\'ve worked for. Go get it!' } },
     { d:'Sun', title:'Rest', sub:'You did it. Celebrate! 🎉', type:'rest', emoji:'🎉', detail: null },
   ]},
+  { phase: "Post-Moab Recovery", label: "Week of Nov 9 \u00b7 Recover", miles: "Easy only", days: [
+    { d:"Mon", title:"Rest", sub:"You ran a marathon. Full rest", type:"rest", emoji:"\ud83d\ude34", detail: null },
+    { d:"Tue", title:"Easy Walk or Spin", sub:"20 to 30 min \u00b7 very easy", type:"run", emoji:"\ud83c\udfc3", detail: { type:'run', run:'easy', phase:3, notes:'20 to 30 min walk, easy spin or very easy jog · no gym this week' } },
+    { d:"Wed", title:"Rest", sub:"Off legs", type:"rest", emoji:"\ud83d\ude34", detail: null },
+    { d:"Thu", title:"Yoga A", sub:"Gentle hip sequence \u00b7 30 min", type:"yoga", emoji:"\ud83e\uddd8", detail: { type:'yoga', seq:'A' } },
+    { d:"Fri", title:"Rest", sub:"Off legs", type:"rest", emoji:"\ud83d\ude34", detail: null },
+    { d:"Sat", title:"Easy Run", sub:"2 to 3 mi \u00b7 very easy", type:"run", emoji:"\ud83c\udfc3", detail: { type:'run', run:'easy', phase:3, notes:'2 to 3 mi very easy or a walk on the trail · first run back' } },
+    { d:"Sun", title:"Rest", sub:"Full rest", type:"rest", emoji:"\ud83d\ude34", detail: null },
+  ]},
+  { phase: "Post-Moab Recovery", label: "Week of Nov 16 \u00b7 Ease Back In", miles: "Easy only", days: [
+    { d:"Mon", title:"Yoga B", sub:"Upper body & thoracic \u00b7 45 min", type:"yoga", emoji:"\ud83e\uddd8", detail: { type:'yoga', seq:'B' } },
+    { d:"Tue", title:"Gym A", sub:"Express glute med & ankle \u00b7 30 min", type:"gym", emoji:"\ud83d\udcaa", detail: { type:'gym', workout:'A' } },
+    { d:"Wed", title:"Easy Run", sub:"3 mi \u00b7 easy", type:"run", emoji:"\ud83c\udfc3", detail: { type:'run', run:'easy', phase:3, notes:'3 mi easy · Z1 to Z2' } },
+    { d:"Thu", title:"Rest", sub:"Rest or walk", type:"rest", emoji:"\ud83d\ude34", detail: null },
+    { d:"Fri", title:"Gym B", sub:"Downhill strength & power \u00b7 45 min", type:"gym", emoji:"\ud83d\udcaa", detail: { type:'gym', workout:'B' } },
+    { d:"Sat", title:"Easy Run", sub:"4 to 5 mi \u00b7 easy", type:"run", emoji:"\ud83c\udfc3", detail: { type:'run', run:'easy', phase:3, notes:'4 to 5 mi easy · trail · no hard efforts' } },
+    { d:"Sun", title:"Rest", sub:"Full rest", type:"rest", emoji:"\ud83d\ude34", detail: null },
+  ]},
+  { phase: "Ski Prep Phase 1: Stability and mobility foundation", label: "Ski Prep Week 1 \u00b7 Nov 23", miles: "Gym + yoga", days: [
+    { d:"Mon", title:"Yoga A", sub:"Hips, ankles & thoracic \u00b7 45 min", type:"yoga", emoji:"\ud83e\uddd8", detail: { type:'yoga', seq:'A' } },
+    { d:"Tue", title:"Ski Strength 1", sub:"Glute med and stability \u00b7 45 min", type:"gym", emoji:"\u26f7\ufe0f", detail: { type:'ski', phase:1, session:1, week:1, wk:1 } },
+    { d:"Wed", title:"Easy Run or Rest", sub:"Optional easy run \u00b7 conversational", type:"run", emoji:"\ud83c\udfc3", detail: { type:'run', run:'easy', phase:3, notes:'Optional 3 to 4 mi easy, or rest' } },
+    { d:"Thu", title:"Ski Strength 2", sub:"Single leg strength and control \u00b7 45 min", type:"gym", emoji:"\u26f7\ufe0f", detail: { type:'ski', phase:1, session:2, week:1, wk:1 } },
+    { d:"Fri", title:"Ski Strength 3 (optional)", sub:"Mobility and low core \u00b7 30 min \u00b7 skip if you take a class", type:"gym", emoji:"\ud83c\udfbf", detail: { type:'ski', phase:1, session:3, week:1, wk:1 } },
+    { d:"Sat", title:"Ski Day or Easy Run", sub:"Fun day \u00b7 ski, hike or easy trail run", type:"run", emoji:"\ud83c\udfbf", detail: { type:'run', run:'easy', phase:3, notes:'Ski, skin, hike or an easy trail run · keep Ski Strength 1 and 2 at least 48 hours before a hard ski day' } },
+    { d:"Sun", title:"Rest", sub:"Full rest or easy movement", type:"rest", emoji:"\ud83d\ude34", detail: null },
+  ]},
+  { phase: "Ski Prep Phase 1: Stability and mobility foundation", label: "Ski Prep Week 2 \u00b7 Nov 30", miles: "Gym + yoga", days: [
+    { d:"Mon", title:"Yoga B", sub:"Upper body & thoracic \u00b7 45 min", type:"yoga", emoji:"\ud83e\uddd8", detail: { type:'yoga', seq:'B' } },
+    { d:"Tue", title:"Ski Strength 1", sub:"Glute med and stability \u00b7 45 min", type:"gym", emoji:"\u26f7\ufe0f", detail: { type:'ski', phase:1, session:1, week:2, wk:2 } },
+    { d:"Wed", title:"Easy Run or Rest", sub:"Optional easy run \u00b7 conversational", type:"run", emoji:"\ud83c\udfc3", detail: { type:'run', run:'easy', phase:3, notes:'Optional 3 to 4 mi easy, or rest' } },
+    { d:"Thu", title:"Ski Strength 2", sub:"Single leg strength and control \u00b7 45 min", type:"gym", emoji:"\u26f7\ufe0f", detail: { type:'ski', phase:1, session:2, week:2, wk:2 } },
+    { d:"Fri", title:"Ski Strength 3 (optional)", sub:"Mobility and low core \u00b7 30 min \u00b7 skip if you take a class", type:"gym", emoji:"\ud83c\udfbf", detail: { type:'ski', phase:1, session:3, week:2, wk:2 } },
+    { d:"Sat", title:"Ski Day or Easy Run", sub:"Fun day \u00b7 ski, hike or easy trail run", type:"run", emoji:"\ud83c\udfbf", detail: { type:'run', run:'easy', phase:3, notes:'Ski, skin, hike or an easy trail run · keep Ski Strength 1 and 2 at least 48 hours before a hard ski day' } },
+    { d:"Sun", title:"Rest", sub:"Full rest or easy movement", type:"rest", emoji:"\ud83d\ude34", detail: null },
+  ]},
+  { phase: "Ski Prep Phase 1: Stability and mobility foundation", label: "Ski Prep Week 3 \u00b7 Dec 7", miles: "Gym + yoga", days: [
+    { d:"Mon", title:"Yoga A", sub:"Hips, ankles & thoracic \u00b7 45 min", type:"yoga", emoji:"\ud83e\uddd8", detail: { type:'yoga', seq:'A' } },
+    { d:"Tue", title:"Ski Strength 1", sub:"Glute med and stability \u00b7 45 min", type:"gym", emoji:"\u26f7\ufe0f", detail: { type:'ski', phase:1, session:1, week:3, wk:3 } },
+    { d:"Wed", title:"Easy Run or Rest", sub:"Optional easy run \u00b7 conversational", type:"run", emoji:"\ud83c\udfc3", detail: { type:'run', run:'easy', phase:3, notes:'Optional 3 to 4 mi easy, or rest' } },
+    { d:"Thu", title:"Ski Strength 2", sub:"Single leg strength and control \u00b7 45 min", type:"gym", emoji:"\u26f7\ufe0f", detail: { type:'ski', phase:1, session:2, week:3, wk:3 } },
+    { d:"Fri", title:"Ski Strength 3 (optional)", sub:"Mobility and low core \u00b7 30 min \u00b7 skip if you take a class", type:"gym", emoji:"\ud83c\udfbf", detail: { type:'ski', phase:1, session:3, week:3, wk:3 } },
+    { d:"Sat", title:"Ski Day or Easy Run", sub:"Fun day \u00b7 ski, hike or easy trail run", type:"run", emoji:"\ud83c\udfbf", detail: { type:'run', run:'easy', phase:3, notes:'Ski, skin, hike or an easy trail run · keep Ski Strength 1 and 2 at least 48 hours before a hard ski day' } },
+    { d:"Sun", title:"Rest", sub:"Full rest or easy movement", type:"rest", emoji:"\ud83d\ude34", detail: null },
+  ]},
+  { phase: "Ski Prep Phase 1: Stability and mobility foundation", label: "Ski Prep Week 4 \u00b7 Dec 14 \u00b7 Deload", miles: "Gym + yoga", days: [
+    { d:"Mon", title:"Yoga B", sub:"Upper body & thoracic \u00b7 45 min", type:"yoga", emoji:"\ud83e\uddd8", detail: { type:'yoga', seq:'B' } },
+    { d:"Tue", title:"Ski Strength 1", sub:"Glute med and stability \u00b7 45 min", type:"gym", emoji:"\u26f7\ufe0f", detail: { type:'ski', phase:1, session:1, week:4, wk:4 } },
+    { d:"Wed", title:"Easy Run or Rest", sub:"Optional easy run \u00b7 conversational", type:"run", emoji:"\ud83c\udfc3", detail: { type:'run', run:'easy', phase:3, notes:'Optional 3 to 4 mi easy, or rest' } },
+    { d:"Thu", title:"Ski Strength 2", sub:"Single leg strength and control \u00b7 45 min", type:"gym", emoji:"\u26f7\ufe0f", detail: { type:'ski', phase:1, session:2, week:4, wk:4 } },
+    { d:"Fri", title:"Ski Strength 3 (optional)", sub:"Mobility and low core \u00b7 30 min \u00b7 skip if you take a class", type:"gym", emoji:"\ud83c\udfbf", detail: { type:'ski', phase:1, session:3, week:4, wk:4 } },
+    { d:"Sat", title:"Ski Day or Easy Run", sub:"Fun day \u00b7 ski, hike or easy trail run", type:"run", emoji:"\ud83c\udfbf", detail: { type:'run', run:'easy', phase:3, notes:'Ski, skin, hike or an easy trail run · keep Ski Strength 1 and 2 at least 48 hours before a hard ski day' } },
+    { d:"Sun", title:"Rest", sub:"Full rest or easy movement", type:"rest", emoji:"\ud83d\ude34", detail: null },
+  ]},
+  { phase: "Ski Prep Phase 2: Strength build", label: "Ski Prep Week 5 \u00b7 Dec 21", miles: "Gym + yoga", days: [
+    { d:"Mon", title:"Yoga A", sub:"Hips, ankles & thoracic \u00b7 45 min", type:"yoga", emoji:"\ud83e\uddd8", detail: { type:'yoga', seq:'A' } },
+    { d:"Tue", title:"Ski Strength 1", sub:"Lower body strength \u00b7 45 min", type:"gym", emoji:"\u26f7\ufe0f", detail: { type:'ski', phase:2, session:1, week:5, wk:1 } },
+    { d:"Wed", title:"Easy Run or Rest", sub:"Optional easy run \u00b7 conversational", type:"run", emoji:"\ud83c\udfc3", detail: { type:'run', run:'easy', phase:3, notes:'Optional 3 to 4 mi easy, or rest' } },
+    { d:"Thu", title:"Ski Strength 2", sub:"Single leg stability and lateral control \u00b7 45 min", type:"gym", emoji:"\u26f7\ufe0f", detail: { type:'ski', phase:2, session:2, week:5, wk:1 } },
+    { d:"Fri", title:"Ski Strength 3 (optional)", sub:"Light stability and core \u00b7 30 min \u00b7 skip if you take a class", type:"gym", emoji:"\ud83c\udfbf", detail: { type:'ski', phase:2, session:3, week:5, wk:1 } },
+    { d:"Sat", title:"Ski Day or Easy Run", sub:"Fun day \u00b7 ski, hike or easy trail run", type:"run", emoji:"\ud83c\udfbf", detail: { type:'run', run:'easy', phase:3, notes:'Ski, skin, hike or an easy trail run · keep Ski Strength 1 and 2 at least 48 hours before a hard ski day' } },
+    { d:"Sun", title:"Rest", sub:"Full rest or easy movement", type:"rest", emoji:"\ud83d\ude34", detail: null },
+  ]},
+  { phase: "Ski Prep Phase 2: Strength build", label: "Ski Prep Week 6 \u00b7 Dec 28", miles: "Gym + yoga", days: [
+    { d:"Mon", title:"Yoga B", sub:"Upper body & thoracic \u00b7 45 min", type:"yoga", emoji:"\ud83e\uddd8", detail: { type:'yoga', seq:'B' } },
+    { d:"Tue", title:"Ski Strength 1", sub:"Lower body strength \u00b7 45 min", type:"gym", emoji:"\u26f7\ufe0f", detail: { type:'ski', phase:2, session:1, week:6, wk:2 } },
+    { d:"Wed", title:"Easy Run or Rest", sub:"Optional easy run \u00b7 conversational", type:"run", emoji:"\ud83c\udfc3", detail: { type:'run', run:'easy', phase:3, notes:'Optional 3 to 4 mi easy, or rest' } },
+    { d:"Thu", title:"Ski Strength 2", sub:"Single leg stability and lateral control \u00b7 45 min", type:"gym", emoji:"\u26f7\ufe0f", detail: { type:'ski', phase:2, session:2, week:6, wk:2 } },
+    { d:"Fri", title:"Ski Strength 3 (optional)", sub:"Light stability and core \u00b7 30 min \u00b7 skip if you take a class", type:"gym", emoji:"\ud83c\udfbf", detail: { type:'ski', phase:2, session:3, week:6, wk:2 } },
+    { d:"Sat", title:"Ski Day or Easy Run", sub:"Fun day \u00b7 ski, hike or easy trail run", type:"run", emoji:"\ud83c\udfbf", detail: { type:'run', run:'easy', phase:3, notes:'Ski, skin, hike or an easy trail run · keep Ski Strength 1 and 2 at least 48 hours before a hard ski day' } },
+    { d:"Sun", title:"Rest", sub:"Full rest or easy movement", type:"rest", emoji:"\ud83d\ude34", detail: null },
+  ]},
+  { phase: "Ski Prep Phase 2: Strength build", label: "Ski Prep Week 7 \u00b7 Jan 4", miles: "Gym + yoga", days: [
+    { d:"Mon", title:"Yoga A", sub:"Hips, ankles & thoracic \u00b7 45 min", type:"yoga", emoji:"\ud83e\uddd8", detail: { type:'yoga', seq:'A' } },
+    { d:"Tue", title:"Ski Strength 1", sub:"Lower body strength \u00b7 45 min", type:"gym", emoji:"\u26f7\ufe0f", detail: { type:'ski', phase:2, session:1, week:7, wk:3 } },
+    { d:"Wed", title:"Easy Run or Rest", sub:"Optional easy run \u00b7 conversational", type:"run", emoji:"\ud83c\udfc3", detail: { type:'run', run:'easy', phase:3, notes:'Optional 3 to 4 mi easy, or rest' } },
+    { d:"Thu", title:"Ski Strength 2", sub:"Single leg stability and lateral control \u00b7 45 min", type:"gym", emoji:"\u26f7\ufe0f", detail: { type:'ski', phase:2, session:2, week:7, wk:3 } },
+    { d:"Fri", title:"Ski Strength 3 (optional)", sub:"Light stability and core \u00b7 30 min \u00b7 skip if you take a class", type:"gym", emoji:"\ud83c\udfbf", detail: { type:'ski', phase:2, session:3, week:7, wk:3 } },
+    { d:"Sat", title:"Ski Day or Easy Run", sub:"Fun day \u00b7 ski, hike or easy trail run", type:"run", emoji:"\ud83c\udfbf", detail: { type:'run', run:'easy', phase:3, notes:'Ski, skin, hike or an easy trail run · keep Ski Strength 1 and 2 at least 48 hours before a hard ski day' } },
+    { d:"Sun", title:"Rest", sub:"Full rest or easy movement", type:"rest", emoji:"\ud83d\ude34", detail: null },
+  ]},
+  { phase: "Ski Prep Phase 2: Strength build", label: "Ski Prep Week 8 \u00b7 Jan 11 \u00b7 Deload", miles: "Gym + yoga", days: [
+    { d:"Mon", title:"Yoga B", sub:"Upper body & thoracic \u00b7 45 min", type:"yoga", emoji:"\ud83e\uddd8", detail: { type:'yoga', seq:'B' } },
+    { d:"Tue", title:"Ski Strength 1", sub:"Lower body strength \u00b7 45 min", type:"gym", emoji:"\u26f7\ufe0f", detail: { type:'ski', phase:2, session:1, week:8, wk:4 } },
+    { d:"Wed", title:"Easy Run or Rest", sub:"Optional easy run \u00b7 conversational", type:"run", emoji:"\ud83c\udfc3", detail: { type:'run', run:'easy', phase:3, notes:'Optional 3 to 4 mi easy, or rest' } },
+    { d:"Thu", title:"Ski Strength 2", sub:"Single leg stability and lateral control \u00b7 45 min", type:"gym", emoji:"\u26f7\ufe0f", detail: { type:'ski', phase:2, session:2, week:8, wk:4 } },
+    { d:"Fri", title:"Ski Strength 3 (optional)", sub:"Light stability and core \u00b7 30 min \u00b7 skip if you take a class", type:"gym", emoji:"\ud83c\udfbf", detail: { type:'ski', phase:2, session:3, week:8, wk:4 } },
+    { d:"Sat", title:"Ski Day or Easy Run", sub:"Fun day \u00b7 ski, hike or easy trail run", type:"run", emoji:"\ud83c\udfbf", detail: { type:'run', run:'easy', phase:3, notes:'Ski, skin, hike or an easy trail run · keep Ski Strength 1 and 2 at least 48 hours before a hard ski day' } },
+    { d:"Sun", title:"Rest", sub:"Full rest or easy movement", type:"rest", emoji:"\ud83d\ude34", detail: null },
+  ]},
+  { phase: "Ski Prep Phase 3: Eccentric strength and ski power", label: "Ski Prep Week 9 \u00b7 Jan 18", miles: "Gym + yoga", days: [
+    { d:"Mon", title:"Yoga A", sub:"Hips, ankles & thoracic \u00b7 45 min", type:"yoga", emoji:"\ud83e\uddd8", detail: { type:'yoga', seq:'A' } },
+    { d:"Tue", title:"Ski Strength 1", sub:"Eccentric legs and landing \u00b7 45 min", type:"gym", emoji:"\u26f7\ufe0f", detail: { type:'ski', phase:3, session:1, week:9, wk:1 } },
+    { d:"Wed", title:"Easy Run or Rest", sub:"Optional easy run \u00b7 conversational", type:"run", emoji:"\ud83c\udfc3", detail: { type:'run', run:'easy', phase:3, notes:'Optional 3 to 4 mi easy, or rest' } },
+    { d:"Thu", title:"Ski Strength 2", sub:"Lateral power and stability \u00b7 45 min", type:"gym", emoji:"\u26f7\ufe0f", detail: { type:'ski', phase:3, session:2, week:9, wk:1 } },
+    { d:"Fri", title:"Ski Strength 3 (optional)", sub:"Ski position endurance and core \u00b7 30 min \u00b7 skip if you take a class", type:"gym", emoji:"\ud83c\udfbf", detail: { type:'ski', phase:3, session:3, week:9, wk:1 } },
+    { d:"Sat", title:"Ski Day or Easy Run", sub:"Fun day \u00b7 ski, hike or easy trail run", type:"run", emoji:"\ud83c\udfbf", detail: { type:'run', run:'easy', phase:3, notes:'Ski, skin, hike or an easy trail run · keep Ski Strength 1 and 2 at least 48 hours before a hard ski day' } },
+    { d:"Sun", title:"Rest", sub:"Full rest or easy movement", type:"rest", emoji:"\ud83d\ude34", detail: null },
+  ]},
+  { phase: "Ski Prep Phase 3: Eccentric strength and ski power", label: "Ski Prep Week 10 \u00b7 Jan 25", miles: "Gym + yoga", days: [
+    { d:"Mon", title:"Yoga B", sub:"Upper body & thoracic \u00b7 45 min", type:"yoga", emoji:"\ud83e\uddd8", detail: { type:'yoga', seq:'B' } },
+    { d:"Tue", title:"Ski Strength 1", sub:"Eccentric legs and landing \u00b7 45 min", type:"gym", emoji:"\u26f7\ufe0f", detail: { type:'ski', phase:3, session:1, week:10, wk:2 } },
+    { d:"Wed", title:"Easy Run or Rest", sub:"Optional easy run \u00b7 conversational", type:"run", emoji:"\ud83c\udfc3", detail: { type:'run', run:'easy', phase:3, notes:'Optional 3 to 4 mi easy, or rest' } },
+    { d:"Thu", title:"Ski Strength 2", sub:"Lateral power and stability \u00b7 45 min", type:"gym", emoji:"\u26f7\ufe0f", detail: { type:'ski', phase:3, session:2, week:10, wk:2 } },
+    { d:"Fri", title:"Ski Strength 3 (optional)", sub:"Ski position endurance and core \u00b7 30 min \u00b7 skip if you take a class", type:"gym", emoji:"\ud83c\udfbf", detail: { type:'ski', phase:3, session:3, week:10, wk:2 } },
+    { d:"Sat", title:"Ski Day or Easy Run", sub:"Fun day \u00b7 ski, hike or easy trail run", type:"run", emoji:"\ud83c\udfbf", detail: { type:'run', run:'easy', phase:3, notes:'Ski, skin, hike or an easy trail run · keep Ski Strength 1 and 2 at least 48 hours before a hard ski day' } },
+    { d:"Sun", title:"Rest", sub:"Full rest or easy movement", type:"rest", emoji:"\ud83d\ude34", detail: null },
+  ]},
+  { phase: "Ski Prep Phase 3: Eccentric strength and ski power", label: "Ski Prep Week 11 \u00b7 Feb 1", miles: "Gym + yoga", days: [
+    { d:"Mon", title:"Yoga A", sub:"Hips, ankles & thoracic \u00b7 45 min", type:"yoga", emoji:"\ud83e\uddd8", detail: { type:'yoga', seq:'A' } },
+    { d:"Tue", title:"Ski Strength 1", sub:"Eccentric legs and landing \u00b7 45 min", type:"gym", emoji:"\u26f7\ufe0f", detail: { type:'ski', phase:3, session:1, week:11, wk:3 } },
+    { d:"Wed", title:"Easy Run or Rest", sub:"Optional easy run \u00b7 conversational", type:"run", emoji:"\ud83c\udfc3", detail: { type:'run', run:'easy', phase:3, notes:'Optional 3 to 4 mi easy, or rest' } },
+    { d:"Thu", title:"Ski Strength 2", sub:"Lateral power and stability \u00b7 45 min", type:"gym", emoji:"\u26f7\ufe0f", detail: { type:'ski', phase:3, session:2, week:11, wk:3 } },
+    { d:"Fri", title:"Ski Strength 3 (optional)", sub:"Ski position endurance and core \u00b7 30 min \u00b7 skip if you take a class", type:"gym", emoji:"\ud83c\udfbf", detail: { type:'ski', phase:3, session:3, week:11, wk:3 } },
+    { d:"Sat", title:"Ski Day or Easy Run", sub:"Fun day \u00b7 ski, hike or easy trail run", type:"run", emoji:"\ud83c\udfbf", detail: { type:'run', run:'easy', phase:3, notes:'Ski, skin, hike or an easy trail run · keep Ski Strength 1 and 2 at least 48 hours before a hard ski day' } },
+    { d:"Sun", title:"Rest", sub:"Full rest or easy movement", type:"rest", emoji:"\ud83d\ude34", detail: null },
+  ]},
+  { phase: "Ski Prep Phase 3: Eccentric strength and ski power", label: "Ski Prep Week 12 \u00b7 Feb 8 \u00b7 Deload", miles: "Gym + yoga", days: [
+    { d:"Mon", title:"Yoga B", sub:"Upper body & thoracic \u00b7 45 min", type:"yoga", emoji:"\ud83e\uddd8", detail: { type:'yoga', seq:'B' } },
+    { d:"Tue", title:"Ski Strength 1", sub:"Eccentric legs and landing \u00b7 45 min", type:"gym", emoji:"\u26f7\ufe0f", detail: { type:'ski', phase:3, session:1, week:12, wk:4 } },
+    { d:"Wed", title:"Easy Run or Rest", sub:"Optional easy run \u00b7 conversational", type:"run", emoji:"\ud83c\udfc3", detail: { type:'run', run:'easy', phase:3, notes:'Optional 3 to 4 mi easy, or rest' } },
+    { d:"Thu", title:"Ski Strength 2", sub:"Lateral power and stability \u00b7 45 min", type:"gym", emoji:"\u26f7\ufe0f", detail: { type:'ski', phase:3, session:2, week:12, wk:4 } },
+    { d:"Fri", title:"Ski Strength 3 (optional)", sub:"Ski position endurance and core \u00b7 30 min \u00b7 skip if you take a class", type:"gym", emoji:"\ud83c\udfbf", detail: { type:'ski', phase:3, session:3, week:12, wk:4 } },
+    { d:"Sat", title:"Ski Day or Easy Run", sub:"Fun day \u00b7 ski, hike or easy trail run", type:"run", emoji:"\ud83c\udfbf", detail: { type:'run', run:'easy', phase:3, notes:'Ski, skin, hike or an easy trail run · keep Ski Strength 1 and 2 at least 48 hours before a hard ski day' } },
+    { d:"Sun", title:"Rest", sub:"Full rest or easy movement", type:"rest", emoji:"\ud83d\ude34", detail: null },
+  ]},
+  { phase: "Ski Prep Phase 4: Endurance and maintenance", label: "Ski Prep Week 13 \u00b7 Feb 15", miles: "Gym + yoga", days: [
+    { d:"Mon", title:"Yoga A", sub:"Hips, ankles & thoracic \u00b7 45 min", type:"yoga", emoji:"\ud83e\uddd8", detail: { type:'yoga', seq:'A' } },
+    { d:"Tue", title:"Ski Strength 1", sub:"Leg strength maintenance \u00b7 45 min", type:"gym", emoji:"\u26f7\ufe0f", detail: { type:'ski', phase:4, session:1, week:13, wk:1 } },
+    { d:"Wed", title:"Easy Run or Rest", sub:"Optional easy run \u00b7 conversational", type:"run", emoji:"\ud83c\udfc3", detail: { type:'run', run:'easy', phase:3, notes:'Optional 3 to 4 mi easy, or rest' } },
+    { d:"Thu", title:"Ski Strength 2", sub:"Stability and core circuit \u00b7 40 min", type:"gym", emoji:"\u26f7\ufe0f", detail: { type:'ski', phase:4, session:2, week:13, wk:1 } },
+    { d:"Fri", title:"Ski Strength 3 (optional)", sub:"Mobility circuit \u00b7 30 min \u00b7 skip if you take a class", type:"gym", emoji:"\ud83c\udfbf", detail: { type:'ski', phase:4, session:3, week:13, wk:1 } },
+    { d:"Sat", title:"Ski Day or Easy Run", sub:"Fun day \u00b7 ski, hike or easy trail run", type:"run", emoji:"\ud83c\udfbf", detail: { type:'run', run:'easy', phase:3, notes:'Ski, skin, hike or an easy trail run · keep Ski Strength 1 and 2 at least 48 hours before a hard ski day' } },
+    { d:"Sun", title:"Rest", sub:"Full rest or easy movement", type:"rest", emoji:"\ud83d\ude34", detail: null },
+  ]},
+  { phase: "Ski Prep Phase 4: Endurance and maintenance", label: "Ski Prep Week 14 \u00b7 Feb 22", miles: "Gym + yoga", days: [
+    { d:"Mon", title:"Yoga B", sub:"Upper body & thoracic \u00b7 45 min", type:"yoga", emoji:"\ud83e\uddd8", detail: { type:'yoga', seq:'B' } },
+    { d:"Tue", title:"Ski Strength 1", sub:"Leg strength maintenance \u00b7 45 min", type:"gym", emoji:"\u26f7\ufe0f", detail: { type:'ski', phase:4, session:1, week:14, wk:2 } },
+    { d:"Wed", title:"Easy Run or Rest", sub:"Optional easy run \u00b7 conversational", type:"run", emoji:"\ud83c\udfc3", detail: { type:'run', run:'easy', phase:3, notes:'Optional 3 to 4 mi easy, or rest' } },
+    { d:"Thu", title:"Ski Strength 2", sub:"Stability and core circuit \u00b7 40 min", type:"gym", emoji:"\u26f7\ufe0f", detail: { type:'ski', phase:4, session:2, week:14, wk:2 } },
+    { d:"Fri", title:"Ski Strength 3 (optional)", sub:"Mobility circuit \u00b7 30 min \u00b7 skip if you take a class", type:"gym", emoji:"\ud83c\udfbf", detail: { type:'ski', phase:4, session:3, week:14, wk:2 } },
+    { d:"Sat", title:"Ski Day or Easy Run", sub:"Fun day \u00b7 ski, hike or easy trail run", type:"run", emoji:"\ud83c\udfbf", detail: { type:'run', run:'easy', phase:3, notes:'Ski, skin, hike or an easy trail run · keep Ski Strength 1 and 2 at least 48 hours before a hard ski day' } },
+    { d:"Sun", title:"Rest", sub:"Full rest or easy movement", type:"rest", emoji:"\ud83d\ude34", detail: null },
+  ]},
+  { phase: "Ski Prep Phase 4: Endurance and maintenance", label: "Ski Prep Week 15 \u00b7 Mar 1", miles: "Gym + yoga", days: [
+    { d:"Mon", title:"Yoga A", sub:"Hips, ankles & thoracic \u00b7 45 min", type:"yoga", emoji:"\ud83e\uddd8", detail: { type:'yoga', seq:'A' } },
+    { d:"Tue", title:"Ski Strength 1", sub:"Leg strength maintenance \u00b7 45 min", type:"gym", emoji:"\u26f7\ufe0f", detail: { type:'ski', phase:4, session:1, week:15, wk:3 } },
+    { d:"Wed", title:"Easy Run or Rest", sub:"Optional easy run \u00b7 conversational", type:"run", emoji:"\ud83c\udfc3", detail: { type:'run', run:'easy', phase:3, notes:'Optional 3 to 4 mi easy, or rest' } },
+    { d:"Thu", title:"Ski Strength 2", sub:"Stability and core circuit \u00b7 40 min", type:"gym", emoji:"\u26f7\ufe0f", detail: { type:'ski', phase:4, session:2, week:15, wk:3 } },
+    { d:"Fri", title:"Ski Strength 3 (optional)", sub:"Mobility circuit \u00b7 30 min \u00b7 skip if you take a class", type:"gym", emoji:"\ud83c\udfbf", detail: { type:'ski', phase:4, session:3, week:15, wk:3 } },
+    { d:"Sat", title:"Ski Day or Easy Run", sub:"Fun day \u00b7 ski, hike or easy trail run", type:"run", emoji:"\ud83c\udfbf", detail: { type:'run', run:'easy', phase:3, notes:'Ski, skin, hike or an easy trail run · keep Ski Strength 1 and 2 at least 48 hours before a hard ski day' } },
+    { d:"Sun", title:"Rest", sub:"Full rest or easy movement", type:"rest", emoji:"\ud83d\ude34", detail: null },
+  ]},
+  { phase: "Ski Prep Phase 4: Endurance and maintenance", label: "Ski Prep Week 16 \u00b7 Mar 8 \u00b7 Deload", miles: "Gym + yoga", days: [
+    { d:"Mon", title:"Yoga B", sub:"Upper body & thoracic \u00b7 45 min", type:"yoga", emoji:"\ud83e\uddd8", detail: { type:'yoga', seq:'B' } },
+    { d:"Tue", title:"Ski Strength 1", sub:"Leg strength maintenance \u00b7 45 min", type:"gym", emoji:"\u26f7\ufe0f", detail: { type:'ski', phase:4, session:1, week:16, wk:4 } },
+    { d:"Wed", title:"Easy Run or Rest", sub:"Optional easy run \u00b7 conversational", type:"run", emoji:"\ud83c\udfc3", detail: { type:'run', run:'easy', phase:3, notes:'Optional 3 to 4 mi easy, or rest' } },
+    { d:"Thu", title:"Ski Strength 2", sub:"Stability and core circuit \u00b7 40 min", type:"gym", emoji:"\u26f7\ufe0f", detail: { type:'ski', phase:4, session:2, week:16, wk:4 } },
+    { d:"Fri", title:"Ski Strength 3 (optional)", sub:"Mobility circuit \u00b7 30 min \u00b7 skip if you take a class", type:"gym", emoji:"\ud83c\udfbf", detail: { type:'ski', phase:4, session:3, week:16, wk:4 } },
+    { d:"Sat", title:"Ski Day or Easy Run", sub:"Fun day \u00b7 ski, hike or easy trail run", type:"run", emoji:"\ud83c\udfbf", detail: { type:'run', run:'easy', phase:3, notes:'Ski, skin, hike or an easy trail run · keep Ski Strength 1 and 2 at least 48 hours before a hard ski day' } },
+    { d:"Sun", title:"Rest", sub:"Full rest or easy movement", type:"rest", emoji:"\ud83d\ude34", detail: null },
+  ]},
 ];
+
+const SKI_PHASE_NOTES = {"1": "Moderate effort, about 6 to 7 out of 10. Week 4 is a deload: drop one round from every block.", "2": "Main lifts at about 7 to 8 out of 10 with 2 or 3 reps left. Add weight when every round hits the top of the rep range. Week 8 is a deload: drop one round per block and use about 10 percent less weight.", "3": "Slow lowering, controlled landings, lateral stability. Jumps are low volume and always end in a 2 second stuck landing. Week 12 is a deload: drop one round per block and skip the jumps.", "4": "Reps up, rest down. Keep the Phase 3 weights and aim for 10 to 15 reps. Week 16 is a deload: drop one round per block. Repeat this phase if the season runs past mid March."};
+const SKI_PRIMER = [["Ankle rocks, knee over toes against a wall", "10 each side"], ["Standing hip circles (hip CARs)", "5 each direction, each leg"], ["Open book rotation, lying on your side", "8 each side"], ["Banded glute bridge with a knee squeeze", "10"], ["Single leg balance, eyes open then closed", "20 sec each"]];
+const SKI = [{"n": 1, "name": "Stability and mobility foundation", "sessions": [{"n": 1, "opt": false, "name": "Glute med and stability", "min": 45, "blocks": [{"label": "A, 3 rounds, rest 45 sec", "ex": [["Box squat with a goblet KB, 3 sec lower", "10", "Goblet squat with a 2 sec pause at the bottom", "10"], ["Side lying hip abduction with a band", "12 each", "Banded lateral walk", "10 steps each way"]]}, {"label": "B, 3 rounds, rest 45 sec", "ex": [["Single leg RDL, KB in the opposite hand", "8 each", "Kickstand RDL", "8 each"], ["Copenhagen plank, forearm down, knee on bench", "20 sec each", "Adductor squeeze bridge, ball between knees", "12"], ["Dead bug", "8 each", "Reverse crunch", "10"]]}, {"label": "C, 2 rounds, no rest", "ex": [["Single leg balance reach to three points", "5 each", "Single leg balance on a folded mat, eyes closed", "30 sec each"], ["Calf raise, 3 sec lower", "12 each", "Calf raise with a 2 sec pause at the top", "12 each"]]}]}, {"n": 2, "opt": false, "name": "Single leg strength and control", "min": 45, "blocks": [{"label": "A, 3 rounds, rest 60 sec", "ex": [["Split squat, goblet KB", "8 each", "Reverse lunge", "2 sec lower"], ["Standing cable row, neutral grip handle, split stance", "12", "Single arm cable row", "10 each"]]}, {"label": "B, 3 rounds, rest 45 sec", "ex": [["Lateral step down from a box", "8 each", "Forward step down", "3 sec lower"], ["Pallof press, cable at chest height", "10 each", "Pallof hold", "20 sec each"], ["Hip airplane, fingertips on a rack for balance", "5 each", "Standing hip CARs", "5 each direction"]]}, {"label": "C, 2 rounds, rest 30 sec", "ex": [["Cossack squat, bodyweight", "6 each", "Lateral lunge reaching a KB to the floor", "6 each"], ["Half kneeling cable chop, high to low", "10 each", "Standing cable lift, low to high", "10 each"]]}]}, {"n": 3, "opt": true, "name": "Mobility and low core", "min": 30, "blocks": [{"label": "A, 2 rounds, no rest", "ex": [["Deep squat hold, elbows pressing knees out", "45 sec", "Deep squat hold with an overhead reach", "45 sec"], ["Open book rotation", "8 each", "Side lying rotation with a 5 sec hold", "6 each"], ["Ankle rocks", "10 each", "Ankle rocks with a band pulling the ankle back", "10 each"]]}, {"label": "B, 3 rounds, rest 30 sec", "ex": [["Dead bug, KB held overhead in both hands", "8 each", "Heel slide dead bug", "10 each"], ["Forearm side plank with a hip dip", "10 each", "Forearm side plank hold", "30 sec each"], ["Glute bridge march", "10 each", "Single leg bridge", "8 each"]]}, {"label": "C, 2 rounds, no rest", "ex": [["Single leg balance, eyes closed", "30 sec each", "Single leg balance on a folded mat, reaching", "30 sec each"]]}]}]}, {"n": 2, "name": "Strength build", "sessions": [{"n": 1, "opt": false, "name": "Lower body strength", "min": 45, "blocks": [{"label": "A, 4 rounds, rest 75 sec", "ex": [["Heavy goblet squat", "6 to 8", "Box squat with a heavy KB at the chest, 2 sec pause", "6 to 8"], ["Cable pull through, standing", "10", "Sumo KB deadlift", "8"]]}, {"label": "B, 3 rounds, rest 60 sec", "ex": [["Bulgarian split squat, goblet KB", "8 each", "Rear foot elevated split squat, 3 sec lower", "6 each"], ["Single leg hip thrust, back on a bench", "8 each", "Banded hip thrust on a bench, weight on the hips", "10"]]}, {"label": "C, 2 rounds, rest 30 sec", "ex": [["Forearm side plank with a top leg raise", "10 each", "Forearm side plank hold", "30 sec each"], ["Pallof press with a step out", "8 each", "Half kneeling cable chop", "10 each"]]}]}, {"n": 2, "opt": false, "name": "Single leg stability and lateral control", "min": 45, "blocks": [{"label": "A, 4 rounds, rest 60 sec", "ex": [["Single leg RDL to a row, KB", "8 each", "Single leg RDL with two hand weights", "8 each"], ["Standing cable straight arm pulldown", "12", "Standing cable face pull", "12"]]}, {"label": "B, 3 rounds, rest 45 sec", "ex": [["Lateral step down, goblet KB", "8 each", "Lateral step up to a box", "8 each"], ["Cossack squat, goblet KB", "6 each", "Skater squat, rear toe tap", "6 each"]]}, {"label": "C, 2 rounds, rest 30 sec", "ex": [["Copenhagen plank, forearm down, full lever", "20 to 30 sec each", "Side plank with a Copenhagen leg lift", "8 each"], ["Reverse crunch", "12", "Dead bug", "10 each"]]}]}, {"n": 3, "opt": true, "name": "Light stability and core", "min": 30, "blocks": [{"label": "A, 2 rounds, no rest", "ex": [["Single leg balance, passing a KB around the waist", "30 sec each", "Single leg balance, reaching a KB to the floor", "6 each"], ["Hip flexor stretch, half kneeling", "60 sec each", "Deep squat hold", "60 sec"]]}, {"label": "B, 3 rounds, rest 30 sec", "ex": [["Pallof press", "10 each", "Pallof press with an overhead press", "8 each"], ["Single leg glute bridge", "10 each", "Hip airplane, fingertips on a rack", "5 each"], ["Dead bug, KB held overhead", "8 each", "Heel slide dead bug", "10 each"]]}]}]}, {"n": 3, "name": "Eccentric strength and ski power", "sessions": [{"n": 1, "opt": false, "name": "Eccentric legs and landing", "min": 45, "blocks": [{"label": "A, 4 rounds, rest 75 sec", "ex": [["Slow step down from a high box, 4 sec lower", "6 each", "Slow step down holding a goblet KB", "6 each"], ["Box jump, stick the landing", "5", "Drop landing from a low box, stick", "5"]]}, {"label": "B, 3 rounds, rest 60 sec", "ex": [["Single leg RDL, KB", "8 each", "Kickstand RDL, heavy", "8 each"], ["Heavy goblet squat, 3 sec lower", "6", "Bulgarian split squat, 3 sec lower", "6 each"]]}, {"label": "C, 2 rounds, rest 30 sec", "ex": [["Wall sit holding a goblet KB", "40 sec", "Wall sit with a band around the knees pushing out", "45 sec"], ["Forearm plank with an alternating leg lift", "8 each", "Forearm plank body saw", "10"]]}]}, {"n": 2, "opt": false, "name": "Lateral power and stability", "min": 45, "blocks": [{"label": "A, 4 rounds, rest 60 sec", "ex": [["Lateral bound, stick for 2 sec", "5 each side", "Skater hop, stick for 2 sec", "5 each"], ["Standing cable row, split stance", "10", "Standing cable straight arm pulldown", "12"]]}, {"label": "B, 3 rounds, rest 45 sec", "ex": [["Cossack squat, goblet KB", "6 each", "Lateral lunge with a KB", "8 each"], ["Hip airplane, fingertips on a rack", "5 each", "Standing cable hip abduction", "12 each"], ["Pallof press", "10 each", "Half kneeling cable chop", "10 each"]]}, {"label": "C, 2 rounds, rest 30 sec", "ex": [["Copenhagen plank, forearm down", "30 sec each", "Forearm side plank hold", "40 sec each"]]}]}, {"n": 3, "opt": true, "name": "Ski position endurance and core", "min": 30, "blocks": [{"label": "A, 3 rounds, rest 30 sec", "ex": [["Wall sit", "45 sec", "Goblet squat hold at parallel", "30 sec"], ["Single leg balance reach", "5 each", "Single leg balance, eyes closed", "30 sec each"]]}, {"label": "B, 3 rounds, rest 30 sec", "ex": [["Dead bug", "8 each", "Reverse crunch", "12"], ["Forearm side plank", "30 sec each", "Forearm side plank with a hip dip", "10 each"], ["Glute bridge march", "10 each", "Single leg bridge", "8 each"]]}, {"label": "C, 1 round, no rest", "ex": [["Hip flexor stretch, half kneeling", "60 sec each", "Deep squat hold", "60 sec"], ["Open book rotation", "8 each", "Side lying rotation with a 5 sec hold", "6 each"]]}]}]}, {"n": 4, "name": "Endurance and maintenance", "sessions": [{"n": 1, "opt": false, "name": "Leg strength maintenance", "min": 45, "blocks": [{"label": "A, 3 rounds, rest 60 sec", "ex": [["Goblet squat", "10", "Box squat with a goblet KB", "10"], ["Single leg RDL, KB", "10 each", "Cable pull through, standing", "12"]]}, {"label": "B, 3 rounds, rest 45 sec", "ex": [["Reverse lunge, goblet KB", "10 each", "Walking lunge", "10 steps each leg"], ["Lateral step down", "10 each", "Slow step down, 4 sec lower", "6 each"], ["Single leg calf raise", "12 each", "Single leg calf raise with a 2 sec pause at the top", "10 each"]]}, {"label": "C, 2 rounds, rest 30 sec", "ex": [["Wall sit", "45 sec", "Goblet squat hold at parallel", "30 sec"], ["Dead bug", "10 each", "Reverse crunch", "12"]]}]}, {"n": 2, "opt": false, "name": "Stability and core circuit", "min": 40, "blocks": [{"label": "A, 3 rounds, rest 45 sec", "ex": [["Skater squat, rear toe tap", "8 each", "Cossack squat, goblet KB", "8 each"], ["Standing cable row", "12", "Standing cable face pull", "12"]]}, {"label": "B, 3 rounds, rest 30 sec", "ex": [["Banded lateral walk", "12 steps each way", "Side lying hip abduction with a band", "15 each"], ["Copenhagen plank, forearm down", "30 sec each", "Adductor squeeze bridge, ball between knees", "15"], ["Pallof press", "12 each", "Half kneeling cable chop", "10 each"]]}, {"label": "C, 2 rounds, no rest", "ex": [["Single leg balance, eyes closed", "40 sec each", "Single leg balance reach to three points", "6 each"], ["Forearm plank", "40 sec", "Forearm side plank", "30 sec each"]]}]}, {"n": 3, "opt": true, "name": "Mobility circuit", "min": 30, "blocks": [{"label": "Circuit, 3 rounds, about 30 sec between moves", "ex": [["Deep squat hold", "45 sec", "Deep squat hold with an overhead reach", "45 sec"], ["Hip flexor stretch, half kneeling", "45 sec each", "Hip airplane, fingertips on a rack", "5 each"], ["Open book rotation", "8 each", "Side lying rotation with a 5 sec hold", "6 each"], ["Ankle rocks", "10 each", "Ankle rocks with a band pulling the ankle back", "10 each"], ["Glute bridge", "12", "Single leg bridge", "8 each"], ["Dead bug", "8 each", "Heel slide dead bug", "10 each"], ["Single leg balance", "30 sec each", "Forearm side plank hold", "30 sec each"]]}]}]}];
 
 const GYM_A = {
   title: 'Workout A — Express Glute Med & Ankle',
@@ -1071,7 +1237,25 @@ function renderDayDetail(day, dayIdx, log) {
   let html = '';
   const d = day.detail;
 
-  if (d.type === 'gym') {
+  if (d.type === 'ski') {
+    const ph = SKI[d.phase - 1];
+    const sess = ph.sessions[d.session - 1];
+    const even = d.wk % 2 === 0;
+    html += `<div class="detail-section"><div class="detail-section-label">${ph.name} · Week ${d.wk} of 4 · ${even ? 'even week: swap exercises' : 'odd week: exercises as written'}</div>`;
+    html += `<div class="ex-note" style="padding:0 0 8px">${SKI_PHASE_NOTES[d.phase]}</div></div>`;
+    html += `<div class="gym-block-label">Warm up primer · about 5 min · no rest between moves</div><div style="padding:0 14px 8px"><div class="superset-block">`;
+    SKI_PRIMER.forEach(m => { html += `<div class="exercise-row"><div><div class="ex-name">${m[0]}</div></div><div class="ex-sets">${m[1]}</div></div>`; });
+    html += '</div></div>';
+    sess.blocks.forEach(b => {
+      html += `<div class="gym-block-label">${b.label}</div><div style="padding:0 14px 8px"><div class="superset-block">`;
+      b.ex.forEach(e => {
+        const nm = even ? e[2] : e[0], ds = even ? e[3] : e[1], alt = even ? e[0] : e[2];
+        html += `<div class="exercise-row"><div><div class="ex-name">${nm}</div><div class="ex-note">${even ? 'Odd week: ' : 'Even week: '}${alt}</div></div><div class="ex-sets">${ds}</div></div>`;
+      });
+      html += '</div></div>';
+    });
+    html += `<div class="detail-section"><div class="ex-note">No weight on the palms: planks on the forearms, neutral wrists on carries and presses. Stop sets with 2 or 3 reps left. Sharp pain at the knee, hip or wrist means stop and swap to the other week's option.</div></div>`;
+  } else if (d.type === 'gym') {
     const gym = { A: GYM_A, B: GYM_B, C: GYM_C }[d.workout] || GYM_A;
     gym.blocks.forEach(block => {
       html += `<div class="gym-block-label">${block.label}</div>`;
